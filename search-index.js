@@ -20,7 +20,7 @@ const SEARCH_INDEX = [
   { label: 'Biosensors — directed evolution', category: 'Projects', keywords: ['biosensor', 'short-chain fatty acids', 'directed evolution', 'gut monitoring', 'platt'], url: '/projects/#biosensors' },
   { label: 'EPFL SRP — Cell-free DNA replication', category: 'Projects', keywords: ['epfl', 'cell-free', 'dna replication', 'maerkl', 'rsf1010', 'mitomi'], url: '/projects/#minimal-cell' },
   // Awards
-  { label: 'Awards & Honors', category: 'Awards', keywords: ['jacobs fellowship', 'eth scholarship', 'gold medal', 'epfl srp', 'amgen', 'uwc', 'fens'], url: '/awards/' },
+  { label: 'Awards & Honors', category: 'Awards', keywords: ['eigenprize', 'orbit', 'mene capital', 'jacobs fellowship', 'eth scholarship', 'gold medal', 'epfl srp', 'amgen', 'uwc', 'fens'], url: '/awards/' },
   // Publications
   { label: 'Publications overview', category: 'Publications', keywords: ['publications', 'papers', 'preprints', 'book chapter', 'research output'], url: '/publications/' },
   { label: 'PNAS 2022 feedback control circuit', category: 'Publications', keywords: ['pnas', 'genetic mammalian proportional integral feedback control', 'gene regulation', 'khammash', 'frei', 'chang'], url: '/publications/' },
